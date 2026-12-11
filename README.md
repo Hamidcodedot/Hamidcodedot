@@ -1,8 +1,12 @@
 ﻿<div align="center">
 
-  <img src="./assets/header.svg" width="100%" alt="Hamid Shahid" />
+  <h1>Hamid Shahid</h1>
 
-  <br/><br/>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=580&lines=Building+AI+tooling%2C+edge+proxies+%26+full-stack+web+apps.;TypeScript+%C2%B7+Python+%C2%B7+MCP+%C2%B7+FastAPI+%C2%B7+Next.js;Turning+ideas+into+software+that+actually+ships." alt="Typing animation" />
+  </a>
+
+  <br/>
 
   <a href="mailto:iamhamid940@gmail.com">
     <img src="https://img.shields.io/badge/iamhamid940%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
@@ -24,9 +28,19 @@
 
 <br/>
 
-I build full-stack web applications and practical AI tooling—mostly in **TypeScript** and **Python**. My recent work focuses on developer infrastructure for coding agents (MCP servers, rule linters, LLM reverse proxies) alongside production web apps backed by FastAPI, Next.js, and SQLite/PostgreSQL.
+<img src="./assets/vibe.svg" width="100%" alt="" />
 
----
+### About Me
+
+I'm Hamid — a builder who learns best by taking real problems apart and shipping working software from scratch. I enjoy moving across the stack: from writing strict TypeScript and Next.js interfaces to designing Python backends, SQLite/PostgreSQL schemas, and lightweight desktop tools in C#. I care about speed, clean abstractions, and software that feels solid under the hood rather than over-engineered.
+
+> **A quick note on LinkedIn:** I have an account, I just don't really use it — I have zero interest in getting notifications about who viewed my profile. If you want to talk code, collaborate, or discuss an opportunity, email or X is the fastest way to reach me.
+
+### What Drives Me
+
+AI is moving fast, and most of the interesting problems aren't about training bigger models — they're about building the **infrastructure and interfaces** that make AI reliable in real workflows. Whether it's giving coding agents fast local search over API specs (`AgentWiki`), scrubbing PII at the edge before it ever hits an LLM (`DevVProxy`), or building decision-support tools for real-world domains (`FieldShift`), I'm motivated by turning raw capability into practical, dependable tools that people can actually use.
+
+<img src="./assets/vibe.svg" width="100%" alt="" />
 
 ### Selected Work
 
