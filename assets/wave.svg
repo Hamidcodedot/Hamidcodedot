@@ -1,0 +1,37 @@
+<svg viewBox="0 0 840 44" width="100%" height="44" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="w1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.9" />
+      <stop offset="75%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="w2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0" />
+      <stop offset="35%" stop-color="#818CF8" stop-opacity="0.45" />
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <path fill="none" stroke="url(#w2)" stroke-width="1.5"
+    d="M 0 22 Q 105 8, 210 22 T 420 22 T 630 22 T 840 22">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="
+        M 0 22 Q 105 8, 210 22 T 420 22 T 630 22 T 840 22;
+        M 0 22 Q 105 36, 210 22 T 420 22 T 630 22 T 840 22;
+        M 0 22 Q 105 8, 210 22 T 420 22 T 630 22 T 840 22
+      " />
+  </path>
+
+  <path fill="none" stroke="url(#w1)" stroke-width="2"
+    d="M 0 22 Q 140 36, 280 22 T 560 22 T 840 22">
+    <animate attributeName="d" dur="4.5s" repeatCount="indefinite"
+      values="
+        M 0 22 Q 140 36, 280 22 T 560 22 T 840 22;
+        M 0 22 Q 140 8, 280 22 T 560 22 T 840 22;
+        M 0 22 Q 140 36, 280 22 T 560 22 T 840 22
+      " />
+  </path>
+</svg>
