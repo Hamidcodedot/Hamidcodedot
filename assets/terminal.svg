@@ -1,0 +1,71 @@
+<svg viewBox="0 0 840 278" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#131922" />
+    </linearGradient>
+    <linearGradient id="topGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="65%" stop-color="#818CF8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Window Frame -->
+  <rect x="0.5" y="0.5" width="839" height="277" rx="12" fill="url(#termBg)" stroke="#30363D" stroke-width="1" />
+  <rect x="140" y="1" width="560" height="2" fill="url(#topGlow)" />
+
+  <!-- Title Bar -->
+  <path d="M 1 12 Q 1 1 12 1 L 828 1 Q 839 1 839 12 L 839 36 L 1 36 Z" fill="#161B22" />
+  <line x1="1" y1="36" x2="839" y2="36" stroke="#21262D" stroke-width="1" />
+
+  <!-- Traffic Lights -->
+  <circle cx="22" cy="18.5" r="5.5" fill="#FF5F56" />
+  <circle cx="40" cy="18.5" r="5.5" fill="#FFBD2E" />
+  <circle cx="58" cy="18.5" r="5.5" fill="#27C93F" />
+
+  <!-- Window Title -->
+  <text x="420" y="22.5" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500">hamid@dev: ~/profile</text>
+
+  <!-- Live Pulse Dot -->
+  <circle cx="808" cy="18.5" r="3.5" fill="#3FB950">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Line 1: whoami -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.1s" fill="freeze" />
+    <text x="24" y="68" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">❯</text>
+    <text x="42" y="68" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">whoami</text>
+    <text x="24" y="90" fill="#A5D6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">Hamid Shahid · AI-assisted builder (TypeScript, Python, C#)</text>
+  </g>
+
+  <!-- Line 2: workflow -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.45s" fill="freeze" />
+    <text x="24" y="122" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">❯</text>
+    <text x="42" y="122" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">cat workflow.txt</text>
+    <text x="24" y="144" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">orchestrating coding agents · tight specs · MCP servers &amp; edge proxies</text>
+  </g>
+
+  <!-- Line 3: portfolio -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.8s" fill="freeze" />
+    <text x="24" y="176" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">❯</text>
+    <text x="42" y="176" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">open https://hamid-shahid.vercel.app</text>
+    <text x="24" y="198" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">200 OK · live portfolio &amp; shipped builds</text>
+  </g>
+
+  <!-- Line 4: linkedin sarcasm -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.15s" fill="freeze" />
+    <text x="24" y="230" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">❯</text>
+    <text x="42" y="230" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">status --linkedin</text>
+    <text x="24" y="252" fill="#F87171" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">disabled</text>
+    <text x="96" y="252" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">// I hate LinkedIn. No, I don't want to know who viewed my profile. 🙃</text>
+    <rect x="742" y="239" width="8" height="15" rx="1" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>
