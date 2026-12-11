@@ -67,12 +67,8 @@ AI is moving fast, and most of the interesting problems aren't about training bi
 
 <img src="./assets/vibe.svg" width="100%" alt="" />
 
-### Top Languages by Repo
+### Currently Learning
 
-<div align="center">
-  <a href="https://github.com/Hamidcodedot?tab=repositories">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hamidcodedot&theme=tokyonight" height="190" alt="Repos per Language" />
-    &nbsp;
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hamidcodedot&theme=tokyonight" height="190" alt="Most Commit Language" />
-  </a>
-</div>
+- **Agentic Systems & AI Engineering:** Orchestrating multi-agent coding workflows, MCP tooling, and reliable LLM guardrails.
+- **Backend & Edge Infrastructure:** Low-latency proxying, deterministic caching, and clean API/database design in Python and TypeScript.
+- **Applied ML Foundations:** Working through core machine learning, data analysis, and model evaluation fundamentals.
