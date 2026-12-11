@@ -26,7 +26,13 @@
 
   <br/><br/>
 
-  <sub><i>I hate LinkedIn. No, I don't want to know who viewed my profile.</i></sub>
+  <p align="center">
+    <a href="https://hamid-shahid.vercel.app">
+      <img src="https://img.shields.io/badge/Portfolio-hamid--shahid.vercel.app-0F172A?style=flat-square&logo=vercel&logoColor=38BDF8&labelColor=1E293B" alt="Portfolio" />
+    </a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <sub><i>I hate LinkedIn. No, I don't want to know who viewed my profile. 🙃</i></sub>
+  </p>
 
 </div>
 
