@@ -9,7 +9,7 @@ const hamid = {
   workflow: "AI-assisted development (orchestrating coding agents + tight specs)",
   building: ["MCP servers", "LLM edge proxies", "FastAPI & Next.js apps"],
   portfolio: "https://hamid-shahid.vercel.app",
-  linkedin: false, // I hate LinkedIn. No, I don't want to know who viewed my profile. 🙃
+  linkedin: false, // I hate LinkedIn 🙃
 } as const;
 ```
 
