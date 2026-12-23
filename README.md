@@ -1,6 +1,6 @@
 ﻿# Hamid Shahid
 
-AI-assisted developer building **MCP servers**, **LLM edge proxies**, and **full-stack web apps** in TypeScript and Python.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=1000&color=38BDF8&vCenter=true&width=620&height=28&lines=AI-assisted+developer+building+MCP+servers+%26+LLM+edge+proxies.;Full-stack+web+apps+in+TypeScript%2C+Python%2C+FastAPI+%26+Next.js.;Turning+raw+AI+capability+into+software+that+actually+ships." alt="Animated typing status" />
 
 [hamid-shahid.vercel.app](https://hamid-shahid.vercel.app) · [iamhamid940@gmail.com](mailto:iamhamid940@gmail.com) · [X (@ch_hamid77)](https://x.com/ch_hamid77) · [npm (@hamidshahid/agentwiki)](https://www.npmjs.com/package/@hamidshahid/agentwiki)
 
@@ -20,6 +20,8 @@ const hamid = {
 I learn best by taking real problems apart and shipping working software from scratch. AI is moving fast, and the most interesting problems aren't about training bigger models. They're about building the **infrastructure and interfaces** that make AI reliable in real workflows, whether that's local MCP search over API specs or scrubbing PII at the edge before it ever hits an LLM.
 
 ### Shipped Systems
+
+<img src="./assets/signal-flow.svg" width="100%" alt="Animated system signal flow" />
 
 - **[AgentWiki](https://github.com/Hamidcodedot/agentwiki)** (`TypeScript` `Node.js` `SQLite FTS5` `MCP`)
   Local MCP server and CLI (`@hamidshahid/agentwiki`) that indexes OpenAPI 3.0/3.1 specs and Markdown into SQLite FTS5 for coding agents, plus `agentwiki doctor` to lint agent rule files.
@@ -54,3 +56,5 @@ I learn best by taking real problems apart and shipping working software from sc
 - **Agentic Systems:** Multi-agent orchestration, MCP tooling, and reliable LLM guardrails
 - **Backend & Edge:** Low-latency proxying, deterministic caching, and clean API/database design
 - **Applied ML:** Core machine learning, data analysis, and model evaluation fundamentals
+
+<img src="./assets/pulse-bars.svg" width="100%" alt="" />
